@@ -1,0 +1,45 @@
+
+.medicine-form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.medicine-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.medicine-form button {
+  background: #174a75;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.medicine-form button:hover {
+  background: #16845b;
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .medicine-form {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}
